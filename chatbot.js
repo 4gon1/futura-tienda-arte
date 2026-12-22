@@ -32,7 +32,7 @@
   panel.setAttribute('aria-label', 'Asistente de ventas');
 
   const header = make('div', 'venta-chat-header');
-  const title = make('strong', '', 'Asistente de la galería');
+  const title = make('strong', '', 'Asistente del catálogo');
   const close = make('button', 'venta-chat-close', 'Cerrar');
   close.type = 'button';
   close.setAttribute('aria-label', 'Cerrar asistente');
@@ -214,5 +214,5 @@
     quick.appendChild(button);
   });
 
-  addMessage('Hola. Puedo ayudarte a encontrar obras y consultar sus precios y medidas. Solo uso la información que aparece en el catálogo.', 'bot');
+  addMessage('Hola. Puedo ayudarte a encontrar obras y consultar los precios y medidas publicados. Para confirmar disponibilidad, envío o forma de compra, puedo abrir WhatsApp.', 'bot');
 })();
