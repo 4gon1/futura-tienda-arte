@@ -1,297 +1,92 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
- <meta name="google-site-verification" content="Lwibzuz_taOD3f2TOXSmQRuvH9txFskWpSndh90Rd9U" />
-  <meta charset="UTF-8">
-  <title>Fotos con marco</title>
-  <style>
-    body {
-      background-color: #f9f9f9;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-
-    img {
-      border: 4px solid #333;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
-      padding: 5px;
-      background-color: white;
-      margin: 10px;
-      width: 300px; /* opcional: ajusta tamaño */
-    }
-  </style>
-</head>
-
-</html>
-
-
-
-
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Galería de Óleos</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="Lwibzuz_taOD3f2TOXSmQRuvH9txFskWpSndh90Rd9U">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galería de óleos originales de Gon: marinas, paisajes, flores y escenas andaluzas. Consulta obras y disponibilidad por WhatsApp.">
+  <meta name="theme-color" content="#f6f1e7">
+  <title>Óleos de Gon | Galería de Antonio González</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="chatbot.css">
 </head>
-
-<body style="background-color:  Beige ;">
- <!-- Modal con navegación -->
-<div id="myModal" class="modal">
-  <span class="close">&times;</span>
-  <span class="prev">&#10094;</span>
-  <img class="modal-content" id="imgAmpliada">
-  <span class="next">&#10095;</span>
-</div>
-
-<style>
-  /* Lightbox estilo */
-  .modal {
-    display: none;
-    position: fixed;
-    z-index: 1000;
-    padding-top: 60px;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0,0,0,0.9);
-    overflow: hidden;
-  }
-
-  .modal-content {
-    margin: auto;
-    display: block;
-    width: 80%;
-    max-width: 800px;
-    border-radius: 10px;
-    opacity: 0;
-    transform: scale(0.8);
-    transition: opacity 0.4s ease, transform 0.4s ease;
-  }
-
-  .modal.show .modal-content {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  .close {
-    position: absolute;
-    top: 30px;
-    right: 45px;
-    color: white;
-    font-size: 40px;
-    font-weight: bold;
-    cursor: pointer;
-  }
-
-  .close:hover {
-    color: #bbb;
-  }
-
-  .prev, .next {
-    cursor: pointer;
-    position: absolute;
-    top: 50%;
-    width: auto;
-    padding: 16px;
-    color: white;
-    font-weight: bold;
-    font-size: 40px;
-    transition: 0.3s;
-    user-select: none;
-  }
-
-  .prev { left: 10%; }
-  .next { right: 10%; }
-  .prev:hover, .next:hover { color: #ccc; }
-</style>
-
-<script>
-  // Espera a que las imágenes estén cargadas dinámicamente
-  document.addEventListener("DOMContentLoaded", () => {
-    const modal = document.getElementById("myModal");
-    const modalImg = document.getElementById("imgAmpliada");
-    const closeBtn = document.querySelector(".close");
-    const prevBtn = document.querySelector(".prev");
-    const nextBtn = document.querySelector(".next");
-
-    let images = [];
-    let currentIndex = 0;
-
-    function refreshImages() {
-      // Busca imágenes dentro del catálogo (por si se cargan dinámicamente)
-      images = Array.from(document.querySelectorAll("#product-grid img"));
-
-      images.forEach((img, index) => {
-        img.style.cursor = "pointer";
-        img.addEventListener("click", () => openModal(index));
-      });
-    }
-
-    function openModal(index) {
-      currentIndex = index;
-      modal.style.display = "block";
-      setTimeout(() => modal.classList.add("show"), 10);
-      modalImg.src = images[currentIndex].src;
-    }
-
-    function closeModal() {
-      modal.classList.remove("show");
-      setTimeout(() => (modal.style.display = "none"), 300);
-    }
-
-    function showImage(index) {
-      currentIndex = (index + images.length) % images.length;
-      modalImg.src = images[currentIndex].src;
-    }
-
-    // Controles
-    closeBtn.onclick = closeModal;
-    prevBtn.onclick = () => showImage(currentIndex - 1);
-    nextBtn.onclick = () => showImage(currentIndex + 1);
-    modal.onclick = (e) => {
-      if (e.target === modal) closeModal();
-    };
-
-    document.addEventListener("keydown", (e) => {
-      if (modal.style.display === "block") {
-        if (e.key === "ArrowLeft") showImage(currentIndex - 1);
-        if (e.key === "ArrowRight") showImage(currentIndex + 1);
-        if (e.key === "Escape") closeModal();
-      }
-    });
-
-    // Esperar un poco y luego vincular las imágenes cargadas por script.js
-    setTimeout(refreshImages, 1000);
-  });
-</script>
- 
-
-</body>
-<div class="boton-container">
-  <a href="https://www.youtube.com/@4gon1" target="_blank" class="boton-animado">
-    Ir a Antonio Gonzalez
-   en YouTube
-  </a>
-</div>
-
- </body>
-<div class="boton-container">
-  <a href="https://gon.artelista.com/" target="_blank" class="boton-animado">
-    Ir a Antonio Gonzalez
-   en Artelista
-  </a>
-</div>
-  
 <body>
-
-<div class="boton-container">
-  <a href="https://fineartamerica.com/profiles/7-antonio-gonzalez" target="_blank" class="boton-animado">
-    Ir a Antonio Gonzalez Art
-  </a>
-</div>
-
- </body>
-<div class="boton-container">
-  <a href="https://www.artistasdelatierra.com/obra/146211-flor3.html" target="_blank" class="boton-animado">
-    Ir a  Antonio Gonzalez
-   en Artistadelatierra
-  </a>
-</div>
-  
-<body>
- 
-<style>
-  .boton-container {
-    text-align: center;  /* centra el botón en la línea */
-    margin: 30px 0;      /* espacio arriba y abajo */
-  }
-
-  .boton-animado {
-    display: inline-block;
-    background-color: #007bff;
-    color: white;
-    padding: 20px 50px;       /* tamaño grande */
-    font-size: 24px;
-    font-weight: bold;
-    text-decoration: none;
-    border-radius: 12px;
-    box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
-    animation: cambioColor 3s infinite;
-    transition: transform 0.2s;
-  }
-
-  .boton-animado:hover {
-    transform: scale(1.05); /* efecto al pasar el mouse */
-  }
-
-  @keyframes cambioColor {
-    0%   { background-color: #007bff; } /* azul */
-    25%  { background-color: #28a745; } /* verde */
-    50%  { background-color: #ffc107; } /* amarillo */
-    75%  { background-color: #dc3545; } /* rojo */
-    100% { background-color: #007bff; } /* azul otra vez */
-  }
-</style>
-
-  
-  <!-- Hero Section -->
-  <header class="hero">
-    <div class="overlay">
-      <h1 class="title">Galería de Óleos</h1>
-      <nav class="menu">
-        <a href="#catalogo">Catálogo</a>
-        <a href="#sobre">Sobre el artista</a>
-        <a href="#carrito">Carrito</a>
-      </nav>
+  <header class="hero" id="inicio">
+    <div class="hero__shade" aria-hidden="true"></div>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">Óleos de Gon</a>
+      <div class="site-nav__links">
+        <a href="#catalogo">Obras</a>
+        <a href="#sobre">El artista</a>
+        <a href="#carrito">Mi selección</a>
+      </div>
+    </nav>
+    <div class="hero__content">
+      <p class="eyebrow">Pintura al óleo · Andalucía</p>
+      <h1>Obras para mirar<br>con calma</h1>
+      <p class="hero__intro">Marinas, paisajes, flores y escenas llenas de color.</p>
+      <div class="hero__actions">
+        <a class="button button--light" href="#catalogo">Ver las obras</a>
+        <button class="button button--outline" id="contact-artist" type="button">Consultar por WhatsApp</button>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Catálogo -->
-    <section id="catalogo" class="section">
-      <h2>Catálogo</h2>
-      <div class="grid" id="product-grid"></div>
+    <section class="section catalog" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow--dark">Galería</p>
+        <h2 id="catalog-title">Obras disponibles para consultar</h2>
+        <p>Explora la selección y pregunta directamente por la obra que te interese.</p>
+      </div>
+      <p class="catalog-note">Los precios y medidas aparecen tal como están publicados en el catálogo. Confirma disponibilidad, medidas, envío y forma de compra antes de reservar.</p>
+      <div class="grid" id="product-grid" aria-live="polite"></div>
+      <p class="catalog-status" id="catalog-status" role="status"></p>
     </section>
 
-    <!-- Enlaces adicionales -->
-    <section class="links">
-      <a href="https://4gon1.github.io/prueba-3/sobre.html" target="_blank">Mis obras</a>
-      <a href="https://4gon1.blogspot.com/2008/" target="_blank">Mi blog</a>
-      <a href="https://4gon1.github.io/pruevas-web-01/" target="_blank">Más de mis obras</a>
-      <a href="https://4gon1.github.io/cuadros-oleo/" target="_blank">Algo más de mis obras</a>
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <div class="about__inner">
+        <p class="eyebrow eyebrow--dark">Sobre el artista</p>
+        <h2 id="about-title">Antonio González</h2>
+        <p>Artista visual de origen catalán afincado en Andalucía, especializado en pintura al óleo. Su obra explora la luz mediterránea y la memoria emocional, con un estilo entre la figuración y la abstracción.</p>
+        <div class="artist-links" aria-label="Más información sobre el artista">
+          <a href="https://www.youtube.com/@4gon1" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://gon.artelista.com/" target="_blank" rel="noopener noreferrer">Artelista</a>
+          <a href="https://fineartamerica.com/profiles/7-antonio-gonzalez" target="_blank" rel="noopener noreferrer">Fine Art America</a>
+          <a href="https://www.artistasdelatierra.com/obra/146211-flor3.html" target="_blank" rel="noopener noreferrer">Artistas de la Tierra</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Sobre el artista -->
-    <section id="sobre" class="section about">
-      <h2>Sobre el artista</h2>
-      <p>
-        Artista visual de origen catalán afincado en Andalucía,
-        especializado en pintura al óleo. Su obra explora la relación
-        entre la luz mediterránea y la memoria emocional,
-        con un estilo que oscila entre la figuración y la abstracción.
-        Trabaja principalmente con óleos sobre lienzo,
-        donde el color y la textura se convierten en protagonistas.
-      </p>
-    </section>
-
-    <!-- Carrito -->
-    <section id="carrito" class="section cart">
-      <h2>Carrito de compras</h2>
-      <ul id="cart-items"></ul>
-      <button id="checkout-btn">Finalizar pedido por WhatsApp</button>
+    <section class="section cart" id="carrito" aria-labelledby="cart-title">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow--dark">Tu selección</p>
+        <h2 id="cart-title">Consulta tus obras elegidas</h2>
+        <p>Añade una o varias obras y envía la consulta por WhatsApp. No se realiza ningún pago desde esta página.</p>
+      </div>
+      <ul id="cart-items" aria-live="polite"></ul>
+      <button class="button button--green" id="checkout-btn" type="button" disabled>Consultar selección por WhatsApp</button>
+      <p class="cart-status" id="cart-status" role="status"></p>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2025 Galería de Óleos</p>
+  <footer class="site-footer">
+    <p>© <span id="current-year"></span> Antonio González · Óleos de Gon</p>
+    <a href="#inicio">Volver arriba ↑</a>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de la obra" hidden>
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Cerrar imagen ampliada">×</button>
+    <button class="lightbox__arrow lightbox__arrow--prev" id="lightbox-prev" type="button" aria-label="Obra anterior">‹</button>
+    <figure>
+      <img id="lightbox-image" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox__arrow lightbox__arrow--next" id="lightbox-next" type="button" aria-label="Obra siguiente">›</button>
+  </div>
 
   <script src="config.js"></script>
   <script src="script.js"></script>
