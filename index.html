@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="styles.css?v=e45e782">
   <link rel="stylesheet" href="chatbot.css?v=20261225-2">
   <link rel="stylesheet" href="catalogo-extra.css?v=20261225">
+  <link rel="stylesheet" href="colecciones.css?v=1">
 </head>
 <body>
   <header class="hero" id="inicio">
@@ -20,7 +21,7 @@
     <nav class="site-nav" aria-label="Navegación principal">
       <a class="brand" href="#inicio">Óleos de Gon</a>
       <div class="site-nav__links">
-        <a href="#catalogo">Obras</a>
+        <a href="#catalogo">Temas</a>
         <a href="#sobre">El artista</a>
         <a href="#carrito">Mi selección</a>
       </div>
@@ -30,63 +31,59 @@
       <h1>Obras para mirar<br>con calma</h1>
       <p class="hero__intro">Marinas, paisajes, flores y escenas llenas de color.</p>
       <div class="hero__actions">
-        <a class="button button--light" href="#catalogo">Ver las obras</a>
+        <a class="button button--light" href="#catalogo">Explorar colecciones</a>
         <button class="button button--outline" id="contact-artist" type="button">Consultar por WhatsApp</button>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="section catalog" id="catalogo" aria-labelledby="catalog-title">
-      <div class="section-heading">
-        <p class="eyebrow eyebrow--dark">Galería</p>
-        <h2 id="catalog-title">Obras disponibles para consultar</h2>
-        <p>Explora la selección y pregunta directamente por la obra que te interese.</p>
-      </div>
-      <p class="catalog-note">Los precios y medidas aparecen tal como están publicados en el catálogo. Confirma disponibilidad, medidas, envío y forma de compra antes de reservar.</p>
-      <div class="grid" id="product-grid" aria-live="polite"><!-- catalogo-estatico-inicio -->
-<article class="product-card"><a href="obras/web-01/"><img class="product-card__image" src="assets/oleo1.jpg" alt="Cuadro al óleo bodegón #1" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/web-01/">Cuadro al óleo bodegón #1</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/f08/"><img class="product-card__image" src="assets/oleo2.jpg" alt="Rosas grandes" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f08/">Rosas grandes</a></h3><p>6000 €</p></div></article>
-<article class="product-card"><a href="obras/f01/"><img class="product-card__image" src="assets/oleo3.jpg" alt="Chirimoyas I" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f01/">Chirimoyas I</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/web-04/"><img class="product-card__image" src="assets/oleo4.jpg" alt="Cuadro al óleo marina #4" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/web-04/">Cuadro al óleo marina #4</a></h3><p>4500 €</p></div></article>
-<article class="product-card"><a href="obras/m09/"><img class="product-card__image" src="assets/oleo5.jpg" alt="Playa de la Punta de la Mona (ola)" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m09/">Playa de la Punta de la Mona (ola)</a></h3><p>4500 €</p></div></article>
-<article class="product-card"><a href="obras/web-06/"><img class="product-card__image" src="assets/oleo6.jpg" alt="Cuadro al óleo marina #6" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/web-06/">Cuadro al óleo marina #6</a></h3><p>2000 €</p></div></article>
-<article class="product-card"><a href="obras/web-07/"><img class="product-card__image" src="assets/oleo7.jpg" alt="Cuadro al óleo marina #7" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/web-07/">Cuadro al óleo marina #7</a></h3><p>2000 €</p></div></article>
-<article class="product-card"><a href="obras/p05/"><img class="product-card__image" src="assets/oleo8.jpg" alt="Paisaje con camino" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/p05/">Paisaje con camino</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/web-09/"><img class="product-card__image" src="assets/oleo9.jpg" alt="Cuadro al óleo pueblo #9" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/web-09/">Cuadro al óleo pueblo #9</a></h3><p>3500 €</p></div></article>
-<article class="product-card"><a href="obras/m01/"><img class="product-card__image" src="assets/catalogo/m01.jpg" alt="Balcón de Europa" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m01/">Balcón de Europa</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/m03/"><img class="product-card__image" src="assets/catalogo/m03.jpg" alt="Cerro, tarde y chicas" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m03/">Cerro, tarde y chicas</a></h3><p>Precio a consultar</p></div></article>
-<article class="product-card"><a href="obras/m04/"><img class="product-card__image" src="assets/catalogo/m04.jpg" alt="Cerro Gordo desde La Caleta" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m04/">Cerro Gordo desde La Caleta</a></h3><p>Precio a consultar</p></div></article>
-<article class="product-card"><a href="obras/m05/"><img class="product-card__image" src="assets/catalogo/m05.jpg" alt="Bogambillas, Punta de la Mona" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m05/">Bogambillas, Punta de la Mona</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/m06/"><img class="product-card__image" src="assets/catalogo/m06.jpg" alt="Punta de la Mona" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m06/">Punta de la Mona</a></h3><p>Precio a consultar</p></div></article>
-<article class="product-card"><a href="obras/m07/"><img class="product-card__image" src="assets/catalogo/m07.jpg" alt="Paisaje de la Punta de la Mona" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m07/">Paisaje de la Punta de la Mona</a></h3><p>Precio a consultar</p></div></article>
-<article class="product-card"><a href="obras/m08/"><img class="product-card__image" src="assets/catalogo/m08.jpg" alt="Playa (100×100)" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m08/">Playa (100×100)</a></h3><p>Precio a consultar</p></div></article>
-<article class="product-card"><a href="obras/m10/"><img class="product-card__image" src="assets/catalogo/m10.jpg" alt="Playa y chicas" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m10/">Playa y chicas</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/m11/"><img class="product-card__image" src="assets/catalogo/m11.jpg" alt="Tarde de Cerro Gordo (olas)" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/m11/">Tarde de Cerro Gordo (olas)</a></h3><p>1000 €</p></div></article>
-<article class="product-card"><a href="obras/p01/"><img class="product-card__image" src="assets/catalogo/p01.jpg" alt="Árbol, río y paisaje" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/p01/">Árbol, río y paisaje</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/p02/"><img class="product-card__image" src="assets/catalogo/p02.jpg" alt="Río, árboles amarillos y niña" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/p02/">Río, árboles amarillos y niña</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/p04/"><img class="product-card__image" src="assets/catalogo/p04.jpg" alt="Paisaje de amapolas" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/p04/">Paisaje de amapolas</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/p06/"><img class="product-card__image" src="assets/catalogo/p06.jpg" alt="Paisaje de trigos" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/p06/">Paisaje de trigos</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/p07/"><img class="product-card__image" src="assets/catalogo/p07.jpg" alt="Riachuelo de la Junquera" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/p07/">Riachuelo de la Junquera</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/u01/"><img class="product-card__image" src="assets/catalogo/u01.jpg" alt="Iglesia de Vélez-Málaga" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/u01/">Iglesia de Vélez-Málaga</a></h3><p>1000 €</p></div></article>
-<article class="product-card"><a href="obras/u02/"><img class="product-card__image" src="assets/catalogo/u02.jpg" alt="Casas blancas" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/u02/">Casas blancas</a></h3><p>2000 €</p></div></article>
-<article class="product-card"><a href="obras/u03/"><img class="product-card__image" src="assets/catalogo/u03.jpg" alt="Patio con gatos" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/u03/">Patio con gatos</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/u04/"><img class="product-card__image" src="assets/catalogo/u04.jpg" alt="Patio con niñas" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/u04/">Patio con niñas</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/u05/"><img class="product-card__image" src="assets/catalogo/u05.jpg" alt="Pueblo de Vélez-Málaga" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/u05/">Pueblo de Vélez-Málaga</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/f02/"><img class="product-card__image" src="assets/catalogo/f02.jpg" alt="Chirimoyas II" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f02/">Chirimoyas II</a></h3><p>1000 €</p></div></article>
-<article class="product-card"><a href="obras/f03/"><img class="product-card__image" src="assets/catalogo/f03.jpg" alt="Girasoles" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f03/">Girasoles</a></h3><p>1000 €</p></div></article>
-<article class="product-card"><a href="obras/f04/"><img class="product-card__image" src="assets/catalogo/f04.jpg" alt="Hibisco (100×100)" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f04/">Hibisco (100×100)</a></h3><p>3000 €</p></div></article>
-<article class="product-card"><a href="obras/f05/"><img class="product-card__image" src="assets/catalogo/f05.jpg" alt="Jarrón florero" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f05/">Jarrón florero</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/f07/"><img class="product-card__image" src="assets/catalogo/f07.jpg" alt="Mangos" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f07/">Mangos</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/f09/"><img class="product-card__image" src="assets/catalogo/f09.jpg" alt="Rosas 2" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f09/">Rosas 2</a></h3><p>300 €</p></div></article>
-<article class="product-card"><a href="obras/f10/"><img class="product-card__image" src="assets/catalogo/f10.jpg" alt="Rosas 3" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/f10/">Rosas 3</a></h3><p>300 €</p></div></article>
-<article class="product-card"><a href="obras/h01/"><img class="product-card__image" src="assets/catalogo/h01.jpg" alt="Cordobesa" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/h01/">Cordobesa</a></h3><p>Precio a consultar</p></div></article>
-<article class="product-card"><a href="obras/h02/"><img class="product-card__image" src="assets/catalogo/h02.jpg" alt="Trigales campesinos" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/h02/">Trigales campesinos</a></h3><p>300 €</p></div></article>
-<article class="product-card"><a href="obras/a01/"><img class="product-card__image" src="assets/catalogo/a01.jpg" alt="Debajo del mar" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/a01/">Debajo del mar</a></h3><p>500 €</p></div></article>
-<article class="product-card"><a href="obras/a03/"><img class="product-card__image" src="assets/catalogo/a03.jpg" alt="Toros" loading="lazy"></a><div class="product-card__body"><h3><a href="obras/a03/">Toros</a></h3><p>500 €</p></div></article>
-<!-- catalogo-estatico-fin --></div>
-      <p class="catalog-status" id="catalog-status" role="status"></p>
-    </section>
+    <!-- colecciones-inicio -->
+<section class="section catalog" id="catalogo" aria-labelledby="catalog-title">
+  <div class="section-heading">
+    <p class="eyebrow eyebrow--dark">Galería</p>
+    <h2 id="catalog-title">Explora por temas</h2>
+    <p>Elige una imagen para entrar en su colección y descubrir las obras.</p>
+  </div>
+  <div class="collection-grid">
+<a class="collection-card" href="colecciones/marinas/">
+  <img src="assets/oleo5.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Marinas y playas</strong>
+  <span>La costa, las olas y la luz del Mediterráneo.</span><small>13 obras · Explorar colección →</small></span>
+</a>
+<a class="collection-card" href="colecciones/paisajes/">
+  <img src="assets/oleo8.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Paisajes y naturaleza</strong>
+  <span>Ríos, campos y caminos pintados al óleo.</span><small>6 obras · Explorar colección →</small></span>
+</a>
+<a class="collection-card" href="colecciones/pueblos/">
+  <img src="assets/catalogo/u02.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Pueblos y arquitectura</strong>
+  <span>Calles, patios y rincones de Andalucía.</span><small>6 obras · Explorar colección →</small></span>
+</a>
+<a class="collection-card" href="colecciones/bodegones/">
+  <img src="assets/catalogo/f07.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Bodegones</strong>
+  <span>Frutas y composiciones de estudio.</span><small>4 obras · Explorar colección →</small></span>
+</a>
+<a class="collection-card" href="colecciones/flores/">
+  <img src="assets/oleo2.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Flores</strong>
+  <span>Rosas, girasoles y flores de vivos colores.</span><small>6 obras · Explorar colección →</small></span>
+</a>
+<a class="collection-card" href="colecciones/figuras/">
+  <img src="assets/catalogo/h01.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Figuras y costumbres</strong>
+  <span>Personajes y escenas de la vida cotidiana.</span><small>2 obras · Explorar colección →</small></span>
+</a>
+<a class="collection-card" href="colecciones/animales/">
+  <img src="assets/catalogo/a03.jpg" alt="" loading="lazy" decoding="async">
+  <span class="collection-card__body"><strong>Animales</strong>
+  <span>Obras de temática animal y del mundo submarino.</span><small>2 obras · Explorar colección →</small></span>
+</a>
+  </div>
+</section>
+<!-- colecciones-fin -->
 
     <section class="about" id="sobre" aria-labelledby="about-title">
       <div class="about__inner">
@@ -130,7 +127,7 @@
   </div>
 
   <script src="config.js?v=e45e782"></script>
-  <script src="script.js?v=20261225"></script>
+  <script src="script.js?v=20261225-collections"></script>
   <script src="chatbot.js?v=20261225-2"></script>
 </body>
 </html>

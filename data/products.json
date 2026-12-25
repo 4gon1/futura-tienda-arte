@@ -7,7 +7,8 @@
     "description": "Obra original al óleo sobre lienzo, pieza única #1.",
     "image": "assets/oleo1.jpg",
     "slug": "web-01",
-    "theme": "Pintura al óleo"
+    "theme": "Pintura al óleo",
+    "collection": "bodegones"
   },
   {
     "id": 2,
@@ -17,7 +18,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "image": "assets/oleo2.jpg",
     "slug": "f08",
-    "theme": "Flores y bodegones"
+    "theme": "Flores y bodegones",
+    "collection": "flores"
   },
   {
     "id": 3,
@@ -27,7 +29,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "image": "assets/oleo3.jpg",
     "slug": "f01",
-    "theme": "Flores y bodegones"
+    "theme": "Flores y bodegones",
+    "collection": "bodegones"
   },
   {
     "id": 4,
@@ -37,7 +40,8 @@
     "description": "Obra original al óleo sobre lienzo, pieza única #4.",
     "image": "assets/oleo4.jpg",
     "slug": "web-04",
-    "theme": "Pintura al óleo"
+    "theme": "Pintura al óleo",
+    "collection": "marinas"
   },
   {
     "id": 5,
@@ -47,7 +51,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "image": "assets/oleo5.jpg",
     "slug": "m09",
-    "theme": "Marinas y playas"
+    "theme": "Marinas y playas",
+    "collection": "marinas"
   },
   {
     "id": 6,
@@ -57,7 +62,8 @@
     "description": "Obra original al óleo sobre lienzo, pieza única #6.",
     "image": "assets/oleo6.jpg",
     "slug": "web-06",
-    "theme": "Pintura al óleo"
+    "theme": "Pintura al óleo",
+    "collection": "marinas"
   },
   {
     "id": 7,
@@ -67,7 +73,8 @@
     "description": "Obra original al óleo sobre lienzo, pieza única #7.",
     "image": "assets/oleo7.jpg",
     "slug": "web-07",
-    "theme": "Pintura al óleo"
+    "theme": "Pintura al óleo",
+    "collection": "marinas"
   },
   {
     "id": 8,
@@ -77,7 +84,8 @@
     "description": "Pintura al óleo · Paisajes y naturaleza.",
     "image": "assets/oleo8.jpg",
     "slug": "p05",
-    "theme": "Paisajes y naturaleza"
+    "theme": "Paisajes y naturaleza",
+    "collection": "paisajes"
   },
   {
     "id": 9,
@@ -87,7 +95,8 @@
     "description": "Obra original al óleo sobre lienzo, pieza única #9.",
     "image": "assets/oleo9.jpg",
     "slug": "web-09",
-    "theme": "Pintura al óleo"
+    "theme": "Pintura al óleo",
+    "collection": "pueblos"
   },
   {
     "id": "M01",
@@ -97,7 +106,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/m01.jpg"
+    "image": "assets/catalogo/m01.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M03",
@@ -107,7 +117,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "",
     "size": "",
-    "image": "assets/catalogo/m03.jpg"
+    "image": "assets/catalogo/m03.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M04",
@@ -117,7 +128,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "",
     "size": "",
-    "image": "assets/catalogo/m04.jpg"
+    "image": "assets/catalogo/m04.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M05",
@@ -127,7 +139,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/m05.jpg"
+    "image": "assets/catalogo/m05.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M06",
@@ -137,7 +150,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "",
     "size": "",
-    "image": "assets/catalogo/m06.jpg"
+    "image": "assets/catalogo/m06.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M07",
@@ -147,7 +161,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "",
     "size": "",
-    "image": "assets/catalogo/m07.jpg"
+    "image": "assets/catalogo/m07.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M08",
@@ -157,7 +172,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "",
     "size": "",
-    "image": "assets/catalogo/m08.jpg"
+    "image": "assets/catalogo/m08.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M10",
@@ -167,7 +183,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/m10.jpg"
+    "image": "assets/catalogo/m10.jpg",
+    "collection": "marinas"
   },
   {
     "id": "M11",
@@ -177,7 +194,8 @@
     "description": "Pintura al óleo · Marinas y playas.",
     "price": "1000 €",
     "size": "",
-    "image": "assets/catalogo/m11.jpg"
+    "image": "assets/catalogo/m11.jpg",
+    "collection": "marinas"
   },
   {
     "id": "P01",
@@ -187,7 +205,8 @@
     "description": "Pintura al óleo · Paisajes y naturaleza.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/p01.jpg"
+    "image": "assets/catalogo/p01.jpg",
+    "collection": "paisajes"
   },
   {
     "id": "P02",
@@ -197,7 +216,8 @@
     "description": "Pintura al óleo · Paisajes y naturaleza.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/p02.jpg"
+    "image": "assets/catalogo/p02.jpg",
+    "collection": "paisajes"
   },
   {
     "id": "P04",
@@ -207,7 +227,8 @@
     "description": "Pintura al óleo · Paisajes y naturaleza.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/p04.jpg"
+    "image": "assets/catalogo/p04.jpg",
+    "collection": "paisajes"
   },
   {
     "id": "P06",
@@ -217,7 +238,8 @@
     "description": "Pintura al óleo · Paisajes y naturaleza.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/p06.jpg"
+    "image": "assets/catalogo/p06.jpg",
+    "collection": "paisajes"
   },
   {
     "id": "P07",
@@ -227,7 +249,8 @@
     "description": "Pintura al óleo · Paisajes y naturaleza.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/p07.jpg"
+    "image": "assets/catalogo/p07.jpg",
+    "collection": "paisajes"
   },
   {
     "id": "U01",
@@ -237,7 +260,8 @@
     "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
     "price": "1000 €",
     "size": "",
-    "image": "assets/catalogo/u01.jpg"
+    "image": "assets/catalogo/u01.jpg",
+    "collection": "pueblos"
   },
   {
     "id": "U02",
@@ -247,7 +271,8 @@
     "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
     "price": "2000 €",
     "size": "",
-    "image": "assets/catalogo/u02.jpg"
+    "image": "assets/catalogo/u02.jpg",
+    "collection": "pueblos"
   },
   {
     "id": "U03",
@@ -257,7 +282,8 @@
     "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/u03.jpg"
+    "image": "assets/catalogo/u03.jpg",
+    "collection": "pueblos"
   },
   {
     "id": "U04",
@@ -267,7 +293,8 @@
     "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/u04.jpg"
+    "image": "assets/catalogo/u04.jpg",
+    "collection": "pueblos"
   },
   {
     "id": "U05",
@@ -277,7 +304,8 @@
     "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/u05.jpg"
+    "image": "assets/catalogo/u05.jpg",
+    "collection": "pueblos"
   },
   {
     "id": "F02",
@@ -287,7 +315,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "1000 €",
     "size": "",
-    "image": "assets/catalogo/f02.jpg"
+    "image": "assets/catalogo/f02.jpg",
+    "collection": "bodegones"
   },
   {
     "id": "F03",
@@ -297,7 +326,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "1000 €",
     "size": "",
-    "image": "assets/catalogo/f03.jpg"
+    "image": "assets/catalogo/f03.jpg",
+    "collection": "flores"
   },
   {
     "id": "F04",
@@ -307,7 +337,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "3000 €",
     "size": "",
-    "image": "assets/catalogo/f04.jpg"
+    "image": "assets/catalogo/f04.jpg",
+    "collection": "flores"
   },
   {
     "id": "F05",
@@ -317,7 +348,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/f05.jpg"
+    "image": "assets/catalogo/f05.jpg",
+    "collection": "flores"
   },
   {
     "id": "F07",
@@ -327,7 +359,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/f07.jpg"
+    "image": "assets/catalogo/f07.jpg",
+    "collection": "bodegones"
   },
   {
     "id": "F09",
@@ -337,7 +370,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "300 €",
     "size": "",
-    "image": "assets/catalogo/f09.jpg"
+    "image": "assets/catalogo/f09.jpg",
+    "collection": "flores"
   },
   {
     "id": "F10",
@@ -347,7 +381,8 @@
     "description": "Pintura al óleo · Flores y bodegones.",
     "price": "300 €",
     "size": "",
-    "image": "assets/catalogo/f10.jpg"
+    "image": "assets/catalogo/f10.jpg",
+    "collection": "flores"
   },
   {
     "id": "H01",
@@ -357,7 +392,8 @@
     "description": "Pintura al óleo · Figuras y costumbres.",
     "price": "",
     "size": "",
-    "image": "assets/catalogo/h01.jpg"
+    "image": "assets/catalogo/h01.jpg",
+    "collection": "figuras"
   },
   {
     "id": "H02",
@@ -367,7 +403,8 @@
     "description": "Pintura al óleo · Figuras y costumbres.",
     "price": "300 €",
     "size": "",
-    "image": "assets/catalogo/h02.jpg"
+    "image": "assets/catalogo/h02.jpg",
+    "collection": "figuras"
   },
   {
     "id": "A01",
@@ -377,7 +414,8 @@
     "description": "Pintura al óleo · Animales.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/a01.jpg"
+    "image": "assets/catalogo/a01.jpg",
+    "collection": "animales"
   },
   {
     "id": "A03",
@@ -387,6 +425,7 @@
     "description": "Pintura al óleo · Animales.",
     "price": "500 €",
     "size": "",
-    "image": "assets/catalogo/a03.jpg"
+    "image": "assets/catalogo/a03.jpg",
+    "collection": "animales"
   }
 ]

@@ -1,0 +1,43 @@
+.hero { min-height: min(520px, 65vh); }
+.hero__content { padding-top: clamp(2.5rem, 5vw, 4.5rem); padding-bottom: clamp(3rem, 6vw, 5rem); }
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.collection-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 5px 18px rgba(37,39,31,.06);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.collection-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.collection-card img { display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; background: #e7e2d7; }
+.collection-card__body { display: flex; flex: 1; flex-direction: column; padding: 1.15rem 1.3rem; }
+.collection-card__body strong, .section-heading h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  line-height: 1.18;
+}
+.collection-card__body strong { font-size: 1.55rem; }
+.collection-card__body > span { margin-top: .35rem; color: var(--muted); }
+.collection-card__body small { margin-top: auto; padding-top: .9rem; color: var(--green-dark); font-size: .9rem; font-weight: 700; }
+.collection-header { background: var(--green-dark); color: white; }
+.collection-back { display: inline-block; margin-bottom: 1.5rem; color: var(--green-dark); text-underline-offset: .2em; }
+.section-heading h1 { margin: 0; font-size: clamp(2.3rem, 5vw, 3.8rem); }
+@media (max-width: 640px) {
+  .hero { min-height: 420px; min-height: min(480px, 70svh); }
+  .hero__content { padding-top: 2.5rem; padding-bottom: 3rem; }
+  .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .collection-card__body { padding: .8rem; }
+  .collection-card__body strong { font-size: 1.12rem; }
+  .collection-card__body > span { font-size: .85rem; line-height: 1.4; }
+  .collection-card__body small { font-size: .78rem; }
+}

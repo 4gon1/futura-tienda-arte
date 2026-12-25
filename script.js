@@ -4,8 +4,10 @@ const cartList = document.getElementById('cart-items');
 const cartButton = document.getElementById('checkout-btn');
 const cartStatus = document.getElementById('cart-status');
 const cart = [];
+const cartStorageKey = 'oleos-gon-selection-v1';
 
 let products = [];
+let visibleProducts = [];
 let lightboxIndex = 0;
 let lightboxReturnFocus = null;
 
@@ -50,11 +52,11 @@ function openLightbox(index, trigger) {
   const lightbox = document.getElementById('lightbox');
   const image = document.getElementById('lightbox-image');
   const caption = document.getElementById('lightbox-caption');
-  if (!lightbox || !products.length) return;
+  if (!lightbox || !visibleProducts.length) return;
 
   lightboxReturnFocus = trigger || document.activeElement;
-  lightboxIndex = (index + products.length) % products.length;
-  const product = products[lightboxIndex];
+  lightboxIndex = (index + visibleProducts.length) % visibleProducts.length;
+  const product = visibleProducts[lightboxIndex];
   image.src = product.image;
   image.alt = product.title;
   caption.textContent = product.title;
@@ -71,6 +73,7 @@ function closeLightbox() {
 
 function makeProductCard(product, index) {
   const card = makeElement('article', 'product-card');
+  card.id = 'obra-' + product.slug;
   const imageButton = makeElement('button', 'product-card__image-button');
   imageButton.type = 'button';
   imageButton.setAttribute('aria-label', 'Ampliar imagen: ' + product.title);
@@ -114,11 +117,16 @@ function makeProductCard(product, index) {
 }
 
 function renderProducts() {
-  productGrid.replaceChildren(...products.map(makeProductCard));
-  catalogStatus.textContent = products.length + (products.length === 1 ? ' obra en el catálogo.' : ' obras en el catálogo.');
+  if (!productGrid) return;
+  const collection = productGrid.dataset.collection;
+  visibleProducts = collection ? products.filter(product => product.collection === collection) : products;
+  productGrid.replaceChildren(...visibleProducts.map(makeProductCard));
+  if (catalogStatus) catalogStatus.textContent = visibleProducts.length + (visibleProducts.length === 1 ? ' obra en esta colección.' : ' obras en esta colección.');
 }
 
 function renderCart() {
+  if (!cartList || !cartButton) return;
+  try { localStorage.setItem(cartStorageKey, JSON.stringify(cart.map(item => item.id))); } catch (_) {}
   cartList.replaceChildren();
   cartButton.disabled = cart.length === 0;
 
@@ -150,32 +158,39 @@ function renderCart() {
 
 async function loadProducts() {
   try {
-    const response = await fetch('data/products.json');
+    const response = await fetch('data/products.json?v=20261225-collections');
     if (!response.ok) throw new Error('No se pudo leer el catálogo.');
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('El catálogo no tiene el formato esperado.');
     products = data.filter(product => product && product.id !== undefined && product.title && product.image);
+    try {
+      const saved = JSON.parse(localStorage.getItem(cartStorageKey) || '[]');
+      if (Array.isArray(saved)) cart.push(...products.filter(product => saved.includes(product.id)));
+    } catch (_) {}
+    renderCart();
     renderProducts();
+    if (location.hash.startsWith('#obra-')) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
   } catch (error) {
-    catalogStatus.textContent = 'No se pudo cargar el catálogo. Actualiza la página o consulta al artista por WhatsApp.';
-    productGrid.replaceChildren();
+    if (catalogStatus) catalogStatus.textContent = 'No se pudo cargar el catálogo interactivo. Puedes abrir las fichas de las obras.';
   }
 }
 
-document.getElementById('contact-artist').addEventListener('click', () => {
+document.getElementById('contact-artist')?.addEventListener('click', () => {
   openWhatsApp('Hola, me gustaría consultar las obras al óleo de Gon.');
 });
 
-cartButton.addEventListener('click', () => {
+cartButton?.addEventListener('click', () => {
   if (!cart.length) return;
   const list = cart.map(product => '- ' + product.title + ' (' + (product.price || 'precio a consultar') + ')').join('\n');
   openWhatsApp('Hola, me gustaría consultar esta selección:\n' + list + '\n¿Me confirmas disponibilidad, medidas, envío y forma de compra?');
 });
 
-document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
-document.getElementById('lightbox-prev').addEventListener('click', () => openLightbox(lightboxIndex - 1));
-document.getElementById('lightbox-next').addEventListener('click', () => openLightbox(lightboxIndex + 1));
-document.getElementById('lightbox').addEventListener('click', event => {
+document.getElementById('lightbox-close')?.addEventListener('click', closeLightbox);
+document.getElementById('lightbox-prev')?.addEventListener('click', () => openLightbox(lightboxIndex - 1));
+document.getElementById('lightbox-next')?.addEventListener('click', () => openLightbox(lightboxIndex + 1));
+document.getElementById('lightbox')?.addEventListener('click', event => {
   if (event.target.id === 'lightbox') closeLightbox();
 });
 document.addEventListener('keydown', event => {
@@ -187,5 +202,4 @@ document.addEventListener('keydown', event => {
 });
 
 document.getElementById('current-year').textContent = String(new Date().getFullYear());
-renderCart();
 loadProducts();

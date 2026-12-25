@@ -4,10 +4,14 @@ import json
 import sys
 from pathlib import Path
 from urllib.parse import quote
+import runpy
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from collection_data import membership
 
 root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 base = "https://4gon1.github.io/futura-tienda-arte/"
 products = json.loads((root / "data/products.json").read_text(encoding="utf-8-sig"))
+collections = membership()
 esc = lambda value: html.escape(str(value), quote=True)
 seen = set()
 cards = []
@@ -53,12 +57,12 @@ for p in products:
 <link rel="stylesheet" href="../../catalogo-extra.css">
 <script type="application/ld+json">{ld}</script>
 </head><body class="obra-page"><main>
-<a href="../../#catalogo">← Volver al catálogo</a>
+<a href="../../colecciones/{collections[slug]}/#obra-{slug}">← Volver a la colección</a>
 <h1>{esc(p["title"])}</h1>
 <img src="../../{esc(p["image"])}" alt="{esc(p["title"])}">
 <p>{esc(p.get("description", "Pintura al óleo."))}</p>
 {size_html}<p>{esc(price)}</p>
-<a href="../../#catalogo">Consultar esta obra en el catálogo</a>
+<a href="../../colecciones/{collections[slug]}/#obra-{slug}">Consultar esta obra en su colección</a>
 </main></body></html>
 """
     (detail_dir / "index.html").write_text(page, encoding="utf-8")
@@ -69,24 +73,11 @@ for p in products:
         f'<p>{esc(price)}</p></div></article>'
     )
 
-index = root / "index.html"
-source = index.read_text(encoding="utf-8")
-start, end = "<!-- catalogo-estatico-inicio -->", "<!-- catalogo-estatico-fin -->"
-block = start + "\n" + "\n".join(cards) + "\n" + end
-if start in source:
-    before, remainder = source.split(start, 1)
-    _, after = remainder.split(end, 1)
-    source = before + block + after
-else:
-    marker = '<div class="grid" id="product-grid" aria-live="polite"></div>'
-    if marker not in source:
-        raise ValueError("Catalog grid not found")
-    source = source.replace(marker, '<div class="grid" id="product-grid" aria-live="polite">' + block + '</div>', 1)
-index.write_text(source, encoding="utf-8")
 entries = "\n".join(f"  <url><loc>{esc(url)}</loc></url>" for url in urls)
 (root / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '\n</urlset>\n',
     encoding="utf-8"
 )
+runpy.run_path(str(Path(__file__).with_name("build_collections.py")), run_name="__main__")
 print(f"Generated {len(products)} artwork pages")
