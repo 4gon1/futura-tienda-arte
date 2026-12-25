@@ -1,0 +1,45 @@
+.product-card__detail {
+  display: inline-block;
+  margin-top: .75rem;
+  color: #31523b;
+  text-underline-offset: .2em;
+}
+.venta-chat-artwork {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin: .4rem 0;
+  color: #31523b;
+  font-weight: 600;
+}
+.venta-chat-artwork__image {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: .3rem;
+}
+.venta-chat-catalog-link {
+  display: inline-block;
+  margin: .4rem;
+  color: #31523b;
+  text-underline-offset: .2em;
+}
+.obra-page {
+  margin: 0;
+  background: #f6f1e7;
+  color: #292a25;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+.obra-page main {
+  max-width: 1000px;
+  margin: auto;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+.obra-page h1 { line-height: 1.15; }
+.obra-page img {
+  display: block;
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+}
+.obra-page a { color: #31523b; text-underline-offset: .2em; }

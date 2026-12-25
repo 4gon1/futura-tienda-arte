@@ -5,7 +5,11 @@
     flores: ['flores', 'flor'],
     bodegon: ['bodegon', 'chirimollas'],
     pueblo: ['pueblo'],
-    camino: ['camino']
+    camino: ['camino'],
+    paisaje: ['paisaje', 'naturaleza', 'rio', 'arbol'],
+    arquitectura: ['iglesia', 'pueblo', 'patio', 'casas', 'arquitectura'],
+    figuras: ['figura', 'cordobesa', 'costumbres', 'campesinos'],
+    animales: ['animal', 'toros', 'gatos', 'mariposa']
   };
 
   const normalize = value => String(value || '')
@@ -72,6 +76,16 @@
   }
 
   function addProductButton(product) {
+    if (product.slug) {
+      const link = make('a', 'venta-chat-artwork');
+      link.href = 'obras/' + product.slug + '/';
+      const image = make('img', 'venta-chat-artwork__image');
+      image.src = product.image;
+      image.alt = product.title;
+      image.loading = 'lazy';
+      link.append(image, make('span', '', 'Ver ficha de ' + product.title));
+      log.appendChild(link);
+    }
     const button = make(
       'button',
       'venta-chat-product',
@@ -80,8 +94,8 @@
     button.type = 'button';
     button.addEventListener('click', () => openWhatsApp(
       'Hola, me interesa esta obra: ' + product.title +
-      '. Precio publicado: ' + product.price +
-      '. Medidas: ' + product.size + '. ¿Sigue disponible?'
+      '. Precio: ' + (product.price || 'a consultar') +
+      '. Medidas: ' + (product.size || 'a consultar') + '. ¿Sigue disponible?'
     ));
     log.appendChild(button);
     log.scrollTop = log.scrollHeight;
@@ -126,7 +140,7 @@
         return themes.some(theme => themeTerms[theme].some(term => details.includes(term)));
       });
     }
-    return matches.slice(0, 3);
+    return matches.slice(0, 6);
   }
 
   function answer(question) {
@@ -163,14 +177,14 @@
       if (matches.length) {
         addMessage('Estas obras del catálogo coinciden con lo que buscas. Los precios y medidas son los publicados en la web:', 'bot');
         matches.forEach(product => {
-          addMessage(product.title + ' — ' + product.size + ' — ' + product.price, 'bot');
+          addMessage([product.title, product.size, product.price || 'Precio a consultar'].filter(Boolean).join(' — '), 'bot');
           addProductButton(product);
         });
         return;
       }
 
       if (/precio|medida|tamano|catalogo|obras|cuadros|ensen|muestr/.test(text)) {
-        addMessage('Puedo buscar por tema (marina, flores, bodegón, camino o pueblo). También puedes ver todas las obras en el catálogo.', 'bot');
+        addMessage('Puedo buscar por tema o título (marinas, flores, paisajes, pueblos, figuras y animales). También puedes ver todas las obras en el catálogo.', 'bot');
         return;
       }
 
@@ -213,6 +227,11 @@
     button.addEventListener('click', () => submitQuestion(question));
     quick.appendChild(button);
   });
+
+  const catalogLink = make('a', 'venta-chat-catalog-link', 'Ver el catálogo completo');
+  catalogLink.href = '#catalogo';
+  catalogLink.addEventListener('click', () => setOpen(false));
+  quick.appendChild(catalogLink);
 
   addMessage('Hola. Puedo ayudarte a encontrar obras y consultar los precios y medidas publicados. Para confirmar disponibilidad, envío o forma de compra, puedo abrir WhatsApp.', 'bot');
 })();

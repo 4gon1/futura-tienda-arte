@@ -1,74 +1,392 @@
 [
-    {
-        "id": 1,
-        "title": "Cuadro al óleo bodegón #1",
-        "price": "3000 €",
-        "size": "54x65 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #1.",
-        "image": "assets/oleo1.jpg"
-    },
-    {
-        "id": 2,
-        "title": "Cuadro al óleo flores #2",
-        "price": "6000 €",
-        "size": "100x100 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #2.",
-        "image": "assets/oleo2.jpg"
-    },
-    {
-        "id": 3,
-        "title": "Cuadro al óleo chirimollas #3",
-        "price": "3000 €",
-        "size": "61x50 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #3.",
-        "image": "assets/oleo3.jpg"
-    },
-    {
-        "id": 4,
-        "title": "Cuadro al óleo marina #4",
-        "price": "4500 €",
-        "size": "100x46 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #4.",
-        "image": "assets/oleo4.jpg"
-    },
-    {
-        "id": 5,
-        "title": "Cuadro al óleo marina #5",
-        "price": "4500 €",
-        "size": "100x46 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #5.",
-        "image": "assets/oleo5.jpg"
-    },
-    {
-        "id": 6,
-        "title": "Cuadro al óleo marina #6",
-        "price": "2000 €",
-        "size": "45x35 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #6.",
-        "image": "assets/oleo6.jpg"
-    },
-    {
-        "id": 7,
-        "title": "Cuadro al óleo marina #7",
-        "price": "2000 €",
-        "size": "45x35 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #7.",
-        "image": "assets/oleo7.jpg"
-    },
-    {
-        "id": 8,
-        "title": "Cuadro al óleo camino #8",
-        "price": "3000 €",
-        "size": "90x60 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #8.",
-        "image": "assets/oleo8.jpg"
-    },
-    {
-        "id": 9,
-        "title": "Cuadro al óleo pueblo #9",
-        "price": "3500 €",
-        "size": "56x45 cm",
-        "description": "Obra original al óleo sobre lienzo, pieza única #9.",
-        "image": "assets/oleo9.jpg"
-    }
+  {
+    "id": 1,
+    "title": "Cuadro al óleo bodegón #1",
+    "price": "3000 €",
+    "size": "54x65 cm",
+    "description": "Obra original al óleo sobre lienzo, pieza única #1.",
+    "image": "assets/oleo1.jpg",
+    "slug": "web-01",
+    "theme": "Pintura al óleo"
+  },
+  {
+    "id": 2,
+    "title": "Rosas grandes",
+    "price": "6000 €",
+    "size": "100x100 cm",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "image": "assets/oleo2.jpg",
+    "slug": "f08",
+    "theme": "Flores y bodegones"
+  },
+  {
+    "id": 3,
+    "title": "Chirimoyas I",
+    "price": "3000 €",
+    "size": "61x50 cm",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "image": "assets/oleo3.jpg",
+    "slug": "f01",
+    "theme": "Flores y bodegones"
+  },
+  {
+    "id": 4,
+    "title": "Cuadro al óleo marina #4",
+    "price": "4500 €",
+    "size": "100x46 cm",
+    "description": "Obra original al óleo sobre lienzo, pieza única #4.",
+    "image": "assets/oleo4.jpg",
+    "slug": "web-04",
+    "theme": "Pintura al óleo"
+  },
+  {
+    "id": 5,
+    "title": "Playa de la Punta de la Mona (ola)",
+    "price": "4500 €",
+    "size": "100x46 cm",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "image": "assets/oleo5.jpg",
+    "slug": "m09",
+    "theme": "Marinas y playas"
+  },
+  {
+    "id": 6,
+    "title": "Cuadro al óleo marina #6",
+    "price": "2000 €",
+    "size": "45x35 cm",
+    "description": "Obra original al óleo sobre lienzo, pieza única #6.",
+    "image": "assets/oleo6.jpg",
+    "slug": "web-06",
+    "theme": "Pintura al óleo"
+  },
+  {
+    "id": 7,
+    "title": "Cuadro al óleo marina #7",
+    "price": "2000 €",
+    "size": "45x35 cm",
+    "description": "Obra original al óleo sobre lienzo, pieza única #7.",
+    "image": "assets/oleo7.jpg",
+    "slug": "web-07",
+    "theme": "Pintura al óleo"
+  },
+  {
+    "id": 8,
+    "title": "Paisaje con camino",
+    "price": "3000 €",
+    "size": "90x60 cm",
+    "description": "Pintura al óleo · Paisajes y naturaleza.",
+    "image": "assets/oleo8.jpg",
+    "slug": "p05",
+    "theme": "Paisajes y naturaleza"
+  },
+  {
+    "id": 9,
+    "title": "Cuadro al óleo pueblo #9",
+    "price": "3500 €",
+    "size": "56x45 cm",
+    "description": "Obra original al óleo sobre lienzo, pieza única #9.",
+    "image": "assets/oleo9.jpg",
+    "slug": "web-09",
+    "theme": "Pintura al óleo"
+  },
+  {
+    "id": "M01",
+    "slug": "m01",
+    "title": "Balcón de Europa",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/m01.jpg"
+  },
+  {
+    "id": "M03",
+    "slug": "m03",
+    "title": "Cerro, tarde y chicas",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "",
+    "size": "",
+    "image": "assets/catalogo/m03.jpg"
+  },
+  {
+    "id": "M04",
+    "slug": "m04",
+    "title": "Cerro Gordo desde La Caleta",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "",
+    "size": "",
+    "image": "assets/catalogo/m04.jpg"
+  },
+  {
+    "id": "M05",
+    "slug": "m05",
+    "title": "Bogambillas, Punta de la Mona",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/m05.jpg"
+  },
+  {
+    "id": "M06",
+    "slug": "m06",
+    "title": "Punta de la Mona",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "",
+    "size": "",
+    "image": "assets/catalogo/m06.jpg"
+  },
+  {
+    "id": "M07",
+    "slug": "m07",
+    "title": "Paisaje de la Punta de la Mona",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "",
+    "size": "",
+    "image": "assets/catalogo/m07.jpg"
+  },
+  {
+    "id": "M08",
+    "slug": "m08",
+    "title": "Playa (100×100)",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "",
+    "size": "",
+    "image": "assets/catalogo/m08.jpg"
+  },
+  {
+    "id": "M10",
+    "slug": "m10",
+    "title": "Playa y chicas",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/m10.jpg"
+  },
+  {
+    "id": "M11",
+    "slug": "m11",
+    "title": "Tarde de Cerro Gordo (olas)",
+    "theme": "Marinas y playas",
+    "description": "Pintura al óleo · Marinas y playas.",
+    "price": "1000 €",
+    "size": "",
+    "image": "assets/catalogo/m11.jpg"
+  },
+  {
+    "id": "P01",
+    "slug": "p01",
+    "title": "Árbol, río y paisaje",
+    "theme": "Paisajes y naturaleza",
+    "description": "Pintura al óleo · Paisajes y naturaleza.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/p01.jpg"
+  },
+  {
+    "id": "P02",
+    "slug": "p02",
+    "title": "Río, árboles amarillos y niña",
+    "theme": "Paisajes y naturaleza",
+    "description": "Pintura al óleo · Paisajes y naturaleza.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/p02.jpg"
+  },
+  {
+    "id": "P04",
+    "slug": "p04",
+    "title": "Paisaje de amapolas",
+    "theme": "Paisajes y naturaleza",
+    "description": "Pintura al óleo · Paisajes y naturaleza.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/p04.jpg"
+  },
+  {
+    "id": "P06",
+    "slug": "p06",
+    "title": "Paisaje de trigos",
+    "theme": "Paisajes y naturaleza",
+    "description": "Pintura al óleo · Paisajes y naturaleza.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/p06.jpg"
+  },
+  {
+    "id": "P07",
+    "slug": "p07",
+    "title": "Riachuelo de la Junquera",
+    "theme": "Paisajes y naturaleza",
+    "description": "Pintura al óleo · Paisajes y naturaleza.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/p07.jpg"
+  },
+  {
+    "id": "U01",
+    "slug": "u01",
+    "title": "Iglesia de Vélez-Málaga",
+    "theme": "Pueblos, patios y arquitectura",
+    "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
+    "price": "1000 €",
+    "size": "",
+    "image": "assets/catalogo/u01.jpg"
+  },
+  {
+    "id": "U02",
+    "slug": "u02",
+    "title": "Casas blancas",
+    "theme": "Pueblos, patios y arquitectura",
+    "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
+    "price": "2000 €",
+    "size": "",
+    "image": "assets/catalogo/u02.jpg"
+  },
+  {
+    "id": "U03",
+    "slug": "u03",
+    "title": "Patio con gatos",
+    "theme": "Pueblos, patios y arquitectura",
+    "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/u03.jpg"
+  },
+  {
+    "id": "U04",
+    "slug": "u04",
+    "title": "Patio con niñas",
+    "theme": "Pueblos, patios y arquitectura",
+    "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/u04.jpg"
+  },
+  {
+    "id": "U05",
+    "slug": "u05",
+    "title": "Pueblo de Vélez-Málaga",
+    "theme": "Pueblos, patios y arquitectura",
+    "description": "Pintura al óleo · Pueblos, patios y arquitectura.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/u05.jpg"
+  },
+  {
+    "id": "F02",
+    "slug": "f02",
+    "title": "Chirimoyas II",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "1000 €",
+    "size": "",
+    "image": "assets/catalogo/f02.jpg"
+  },
+  {
+    "id": "F03",
+    "slug": "f03",
+    "title": "Girasoles",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "1000 €",
+    "size": "",
+    "image": "assets/catalogo/f03.jpg"
+  },
+  {
+    "id": "F04",
+    "slug": "f04",
+    "title": "Hibisco (100×100)",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "3000 €",
+    "size": "",
+    "image": "assets/catalogo/f04.jpg"
+  },
+  {
+    "id": "F05",
+    "slug": "f05",
+    "title": "Jarrón florero",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/f05.jpg"
+  },
+  {
+    "id": "F07",
+    "slug": "f07",
+    "title": "Mangos",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/f07.jpg"
+  },
+  {
+    "id": "F09",
+    "slug": "f09",
+    "title": "Rosas 2",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "300 €",
+    "size": "",
+    "image": "assets/catalogo/f09.jpg"
+  },
+  {
+    "id": "F10",
+    "slug": "f10",
+    "title": "Rosas 3",
+    "theme": "Flores y bodegones",
+    "description": "Pintura al óleo · Flores y bodegones.",
+    "price": "300 €",
+    "size": "",
+    "image": "assets/catalogo/f10.jpg"
+  },
+  {
+    "id": "H01",
+    "slug": "h01",
+    "title": "Cordobesa",
+    "theme": "Figuras y costumbres",
+    "description": "Pintura al óleo · Figuras y costumbres.",
+    "price": "",
+    "size": "",
+    "image": "assets/catalogo/h01.jpg"
+  },
+  {
+    "id": "H02",
+    "slug": "h02",
+    "title": "Trigales campesinos",
+    "theme": "Figuras y costumbres",
+    "description": "Pintura al óleo · Figuras y costumbres.",
+    "price": "300 €",
+    "size": "",
+    "image": "assets/catalogo/h02.jpg"
+  },
+  {
+    "id": "A01",
+    "slug": "a01",
+    "title": "Debajo del mar",
+    "theme": "Animales",
+    "description": "Pintura al óleo · Animales.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/a01.jpg"
+  },
+  {
+    "id": "A03",
+    "slug": "a03",
+    "title": "Toros",
+    "theme": "Animales",
+    "description": "Pintura al óleo · Animales.",
+    "price": "500 €",
+    "size": "",
+    "image": "assets/catalogo/a03.jpg"
+  }
 ]

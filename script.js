@@ -40,8 +40,8 @@ function openWhatsApp(message) {
 function askAboutProduct(product) {
   openWhatsApp(
     'Hola, me interesa esta obra: ' + product.title +
-    '. Precio publicado: ' + product.price +
-    '. Medidas publicadas: ' + product.size +
+    '. Precio publicado: ' + (product.price || 'a consultar') +
+    '. Medidas publicadas: ' + (product.size || 'a consultar') +
     '. ¿Sigue disponible? ¿Me confirmas también envío y forma de compra?'
   );
 }
@@ -87,7 +87,7 @@ function makeProductCard(product, index) {
   body.appendChild(makeElement('h3', '', product.title));
   if (product.description) body.appendChild(makeElement('p', 'product-card__description', product.description));
   if (product.size) body.appendChild(makeElement('p', 'product-card__size', 'Medidas publicadas: ' + product.size));
-  if (product.price) body.appendChild(makeElement('p', 'product-card__price', product.price));
+  body.appendChild(makeElement('p', 'product-card__price', product.price || 'Precio a consultar'));
 
   const actions = makeElement('div', 'product-card__actions');
   const contactButton = makeElement('button', 'button product-card__contact', 'Consultar esta obra');
@@ -104,6 +104,11 @@ function makeProductCard(product, index) {
 
   actions.append(contactButton, addButton);
   body.appendChild(actions);
+  if (product.slug) {
+    const detail = makeElement('a', 'product-card__detail', 'Ver ficha de la obra');
+    detail.href = 'obras/' + product.slug + '/';
+    body.appendChild(detail);
+  }
   card.append(imageButton, body);
   return card;
 }
@@ -126,7 +131,7 @@ function renderCart() {
     const item = makeElement('li', 'cart-item');
     const details = makeElement('span', 'cart-item__details');
     details.appendChild(makeElement('span', 'cart-item__title', product.title));
-    details.appendChild(makeElement('span', 'cart-item__price', product.price));
+    details.appendChild(makeElement('span', 'cart-item__price', product.price || 'Precio a consultar'));
 
     const removeButton = makeElement('button', 'cart-item__remove', 'Quitar');
     removeButton.type = 'button';
@@ -163,7 +168,7 @@ document.getElementById('contact-artist').addEventListener('click', () => {
 
 cartButton.addEventListener('click', () => {
   if (!cart.length) return;
-  const list = cart.map(product => '- ' + product.title + ' (' + product.price + ')').join('\n');
+  const list = cart.map(product => '- ' + product.title + ' (' + (product.price || 'precio a consultar') + ')').join('\n');
   openWhatsApp('Hola, me gustaría consultar esta selección:\n' + list + '\n¿Me confirmas disponibilidad, medidas, envío y forma de compra?');
 });
 
