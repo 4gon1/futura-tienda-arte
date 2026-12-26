@@ -158,7 +158,7 @@ function renderCart() {
 
 async function loadProducts() {
   try {
-    const response = await fetch('data/products.json?v=20261225-collections');
+    const response = await fetch('data/products.json?v=20261226-salobrena');
     if (!response.ok) throw new Error('No se pudo leer el catálogo.');
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('El catálogo no tiene el formato esperado.');

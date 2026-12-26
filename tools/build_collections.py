@@ -54,7 +54,7 @@ source = source.replace('<a href="#catalogo">Obras</a>', '<a href="#catalogo">Te
 source = source.replace('href="#catalogo">Ver las obras</a>', 'href="#catalogo">Explorar colecciones</a>')
 if 'href="colecciones.css' not in source:
     source = source.replace("</head>", '  <link rel="stylesheet" href="colecciones.css?v=1">\n</head>', 1)
-source = source.replace('script.js?v=20261225"', 'script.js?v=20261225-collections"')
+source = source.replace('script.js?v=20261225-collections"', 'script.js?v=20261226-salobrena"')
 home.write_text(source, encoding="utf-8")
 
 cart = re.search(r'<section class="section cart" id="carrito".*?</section>', source, re.S).group()
@@ -104,8 +104,8 @@ for key, name, description, cover, _ in COLLECTIONS:
 <a href="index.html#catalogo">Todas las colecciones</a></footer>
 {lightbox}
 <script src="config.js?v=e45e782"></script>
-<script src="script.js?v=20261225-collections"></script>
-<script src="chatbot.js?v=20261225-2"></script>
+<script src="script.js?v=20261226-salobrena"></script>
+<script src="chatbot.js?v=20261226-salobrena"></script>
 </body></html>
 """
     directory = ROOT / "colecciones" / key

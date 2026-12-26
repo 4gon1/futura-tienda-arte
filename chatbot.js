@@ -122,7 +122,7 @@
   document.body.append(toggle, panel, preview);
 
   const state = { selected: null, results: [], lastFocus: null, budget: null };
-  const catalogPromise = fetch('data/products.json').then(response => {
+  const catalogPromise = fetch('data/products.json?v=20261226-salobrena').then(response => {
     if (!response.ok) throw new Error('Catálogo no disponible');
     return response.json();
   }).then(items => Array.isArray(items) ? items : []).catch(() => []);
