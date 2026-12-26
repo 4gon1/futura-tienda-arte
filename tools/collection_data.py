@@ -6,7 +6,7 @@ COLLECTIONS = [
     ("paisajes", "Paisajes y naturaleza", "Ríos, campos y caminos pintados al óleo.", "p05",
      "p05 p01 p02 p04 p06 p07"),
     ("pueblos", "Pueblos y arquitectura", "Calles, patios y rincones de Andalucía.", "u02",
-     "web-09 u01 u02 u03 u04 u05"),
+     "web-09 u01 u02 u03 u04 u05 u06"),
     ("bodegones", "Bodegones", "Frutas y composiciones de estudio.", "f07",
      "web-01 f01 f02 f07"),
     ("flores", "Flores", "Rosas, girasoles y flores de vivos colores.", "f08",

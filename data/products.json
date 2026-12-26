@@ -308,6 +308,17 @@
     "collection": "pueblos"
   },
   {
+    "id": "U06",
+    "slug": "u06",
+    "title": "Pueblo de Salobreña",
+    "theme": "Pueblos, patios y arquitectura",
+    "description": "Óleo de paisaje andaluz con las casas blancas de Salobreña al pie del castillo, bajo un cielo azul.",
+    "price": "3500 €",
+    "size": "45 × 35 cm",
+    "image": "assets/catalogo/u06.jpg",
+    "collection": "pueblos"
+  },
+  {
     "id": "F02",
     "slug": "f02",
     "title": "Chirimoyas II",
